@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# Log de trafego gerado a cada execucao - nao deve ser versionado
+canal_sniffado.json
+
+# Ambientes virtuais, caso venha a usar
+venv/
+.venv/
